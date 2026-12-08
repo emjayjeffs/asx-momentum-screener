@@ -1,29 +1,28 @@
-# ASX Momentum Digest — 2026-12-07
+# ASX Momentum Digest — 2026-12-08
 
-**Scanned:** 1757 stocks | **Passed filters:** 708 | **Uptrends (CU):** 13 | **Accelerating:** 14 | **New Uptrends:** 8 | **Lost Uptrends:** 7
+**Scanned:** 1757 stocks | **Passed filters:** 748 | **Uptrends (CU):** 12 | **Accelerating:** 13 | **New Uptrends:** 5 | **Lost Uptrends:** 5
 
-## Track 1: Momentum Candidates (13)
+## Track 1: Momentum Candidates (12)
 
 Stocks in continuous uptrend (CU), accelerating (AC), or newly entering uptrend (NU). Ranked by composite momentum score.
 
 | # | Ticker | Name | Price | Score | Flags | 1W | 1M | 3M | 6M | 1Y | From 52wH | MCap | Vol(20d) | Sector |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | **DTL** | DTL | $16.06 | 7 | Uptrend, NewUptrend | +11.4% | +1.0% | +34.9% | +13.2% | +5.6% | +0.0% | — | 365K | Unknown |
-| 2 | **CDA** | CDA | $61.26 | 7 | Uptrend, Ext.Uptrend, NewUptrend | +9.6% | +2.6% | +18.3% | +6.1% | +41.9% | -10.6% | — | 641K | Unknown |
-| 3 | **CBA** | CBA | $173.77 | 8 | Uptrend, Ext.Uptrend, NewUptrend | +2.1% | +1.6% | +3.7% | +2.1% | +5.7% | -3.7% | — | 2.3M | Unknown |
-| 4 | **AVH** | AVH | $4.92 | 6 | Uptrend | +1.9% | +6.2% | +51.2% | +159.5% | +8.9% | -4.8% | — | 361K | Unknown |
-| 5 | **OMA** | OMA | $0.80 | 7 | Uptrend, Ext.Uptrend, NewUptrend | +1.3% | +3.3% | +1.3% | +11.9% | +69.6% | -24.3% | — | 1.4M | Unknown |
-| 6 | **MYS** | MYS | $5.16 | 7 | Uptrend, Ext.Uptrend, NewUptrend | +3.0% | +0.4% | +1.0% | +16.3% | +1.0% | -0.8% | — | 145K | Unknown |
-| 7 | **CPU** | CPU | $50.41 | 8 | Uptrend, Ext.Uptrend | +4.8% | +11.9% | +8.8% | +15.0% | +1.8% | -0.5% | — | 1.8M | Unknown |
-| 8 | **NHF** | NHF | $7.42 | 7 | Uptrend, NewUptrend | +4.3% | +5.3% | +2.0% | +3.7% | +0.2% | -0.1% | — | 1.5M | Unknown |
-| 9 | **PGF** | PGF | $3.31 | 8 | Uptrend, Ext.Uptrend | +0.9% | +1.9% | +0.2% | +8.9% | +10.5% | -1.5% | — | 475K | Unknown |
-| 10 | **QBE** | QBE | $29.03 | 7 | Uptrend | +5.2% | +3.2% | +18.5% | +1.0% | +24.9% | +0.0% | — | 3.7M | Unknown |
-| 11 | **PNR** | PNR | $3.45 | 6 | Accelerating | +7.5% | +4.9% | +12.5% | +3.0% | -45.0% | -41.4% | — | 3.4M | Unknown |
-| 12 | **SCG** | SCG | $3.70 | 5 | Accelerating | +1.4% | +1.1% | +1.4% | -0.4% | -8.4% | -8.3% | — | 16.0M | Unknown |
-| 13 | **BIS** | BIS | $4.42 | 5 | Accelerating | +2.6% | +1.7% | -1.1% | -3.5% | -8.9% | -23.1% | — | 59K | Unknown |
+| 1 | **QOZ** | QOZ | $20.15 | 8 | Uptrend, Ext.Uptrend, NewUptrend | +1.7% | +0.5% | +0.8% | +5.6% | +6.7% | -0.3% | — | 148K | Unknown |
+| 2 | **DTL** | DTL | $16.07 | 7 | Uptrend | +8.9% | +3.4% | +38.5% | +10.1% | +5.0% | +0.0% | — | 386K | Unknown |
+| 3 | **MSV** | MSV | $0.68 | 6 | Uptrend, NewUptrend | +7.9% | +1.6% | +21.6% | +11.6% | +60.3% | +0.0% | — | 892K | Unknown |
+| 4 | **CPU** | CPU | $49.84 | 8 | Uptrend, Ext.Uptrend | +0.3% | +15.6% | +11.0% | +10.3% | +4.0% | -1.6% | — | 1.9M | Unknown |
+| 5 | **CDA** | CDA | $59.38 | 7 | Uptrend, Ext.Uptrend | +5.0% | +3.8% | +19.4% | +4.7% | +41.9% | -13.3% | — | 654K | Unknown |
+| 6 | **APA** | APA | $11.49 | 7 | Uptrend, NewUptrend | +0.7% | +1.5% | +3.8% | +7.8% | +15.2% | -0.7% | — | 3.2M | Unknown |
+| 7 | **CBA** | CBA | $174.42 | 8 | Uptrend, Ext.Uptrend | +1.8% | +2.3% | +5.6% | +0.6% | +4.6% | -3.4% | — | 2.3M | Unknown |
+| 8 | **CGS** | CGS | $3.83 | 6 | Uptrend, NewUptrend | +10.1% | +5.8% | +7.9% | +19.3% | +2.8% | +0.0% | — | 391K | Unknown |
+| 9 | **NHF** | NHF | $7.42 | 7 | Uptrend, Accelerating | +2.3% | +7.2% | +3.2% | +1.1% | +1.8% | -0.1% | — | 1.6M | Unknown |
+| 10 | **MYS** | MYS | $5.23 | 7 | Uptrend, Ext.Uptrend | +3.4% | +1.4% | +3.7% | +11.4% | +1.9% | +0.0% | — | 159K | Unknown |
+| 11 | **AUB** | AUB | $33.26 | 7 | Accelerating | +3.8% | +5.6% | +7.8% | +10.4% | -15.8% | -0.9% | — | 358K | Unknown |
+| 12 | **PNR** | PNR | $3.43 | 6 | Accelerating | +4.3% | +7.5% | +12.9% | +5.4% | -46.1% | -41.8% | — | 3.6M | Unknown |
 
 **Sector breakdown:**
-- Unknown: 13 (DTL, CDA, CBA, AVH, OMA, MYS, CPU, NHF, PGF, QBE +3 more)
+- Unknown: 12 (QOZ, DTL, MSV, CPU, CDA, APA, CBA, CGS, NHF, MYS +2 more)
 
 ## Track 2: Reversal Candidates (20)
 
@@ -31,31 +30,31 @@ Stocks 40%+ below 52-week high but showing positive recent segments. Not buy sig
 
 | # | Ticker | Name | Price | From 52wH | From 5yH | 1W | 1M | Score | Wk Streak | MCap | Vol(20d) | Sector |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | **BRE** | BRE | $2.18 | -67.0% | -67.0% | +5.3% | +22.1% | 4 | -1 | — | 1.6M | Unknown |
-| 2 | **CYL** | CYL | $4.81 | -50.1% | -50.1% | +15.1% | +2.5% | 5 | +3 | — | 1.5M | Unknown |
-| 3 | **OCC** | OCC | $0.66 | -41.5% | -62.6% | +9.2% | +4.3% | 4 | +4 | — | 296K | Unknown |
-| 4 | **PNR** | PNR | $3.45 | -41.4% | -51.7% | +7.5% | +4.9% | 6 | +3 | — | 3.4M | Unknown |
-| 5 | **HLS** | HLS | $0.61 | -40.9% | -82.9% | +8.8% | +13.0% | 4 | +1 | — | 3.2M | Unknown |
-| 6 | **GTK** | GTK | $4.19 | -49.1% | -67.8% | +4.0% | +17.8% | 5 | -1 | — | 435K | Unknown |
-| 7 | **MMI** | MMI | $0.95 | -46.8% | -49.7% | +7.3% | +9.9% | 6 | -1 | — | 361K | Unknown |
-| 8 | **CTD** | CTD | $4.00 | -75.1% | -84.1% | +13.0% | -2.7% | 3 | +3 | — | 776K | Unknown |
-| 9 | **MYG** | MYG | $1.81 | -45.4% | -45.4% | +5.2% | +11.0% | 6 | -1 | — | 300K | Unknown |
-| 10 | **ASL** | ASL | $1.47 | -49.3% | -49.3% | +2.4% | +1.1% | 6 | +3 | — | 1.3M | Unknown |
-| 11 | **PFP** | PFP | $2.87 | -41.2% | -49.8% | +0.4% | +8.7% | 5 | +1 | — | 330K | Unknown |
-| 12 | **CIA** | CIA | $1.90 | -71.2% | -76.2% | +7.2% | -14.1% | 3 | +3 | — | 3.2M | Unknown |
-| 13 | **CHN** | CHN | $1.06 | -59.7% | -89.0% | +7.1% | -6.6% | 2 | +3 | — | 1.8M | Unknown |
-| 14 | **MPW** | MPW | $1.34 | -56.6% | -72.3% | +19.0% | -18.1% | 3 | -1 | — | 108K | Unknown |
-| 15 | **RAC** | RAC | $1.59 | -52.7% | -66.1% | +0.3% | +7.8% | 4 | -1 | — | 75K | Unknown |
-| 16 | **IEL** | IEL | $2.65 | -56.1% | -91.8% | -4.0% | +25.5% | 2 | -2 | — | 2.3M | Unknown |
-| 17 | **DYL** | DYL | $0.71 | -75.4% | -75.4% | +5.9% | -10.6% | 5 | +3 | — | 10.9M | Unknown |
-| 18 | **OCL** | OCL | $6.30 | -63.3% | -71.5% | +7.3% | -10.4% | 3 | +2 | — | 73K | Unknown |
-| 19 | **ASB** | ASB | $4.57 | -47.9% | -47.9% | +3.0% | +5.0% | 6 | -1 | — | 1.3M | Unknown |
-| 20 | **OSL** | OSL | $0.55 | -64.4% | -97.5% | +6.8% | -24.8% | 2 | -1 | — | 348K | Unknown |
+| 1 | **CTD** | CTD | $4.19 | -73.9% | -83.3% | +4.8% | +9.9% | 4 | +3 | — | 815K | Unknown |
+| 2 | **BRE** | BRE | $2.20 | -66.7% | -66.7% | +3.3% | +25.7% | 4 | -1 | — | 1.6M | Unknown |
+| 3 | **MMI** | MMI | $0.96 | -46.2% | -49.2% | +9.7% | +8.6% | 5 | +3 | — | 339K | Unknown |
+| 4 | **CYL** | CYL | $4.95 | -48.6% | -48.6% | +16.5% | +4.2% | 5 | +3 | — | 1.5M | Unknown |
+| 5 | **SKS** | SKS | $6.09 | -45.5% | -45.5% | +8.8% | +6.7% | 6 | +3 | — | 860K | Unknown |
+| 6 | **RDY** | RDY | $1.45 | -46.1% | -65.1% | +9.8% | +6.5% | 2 | +2 | — | 145K | Unknown |
+| 7 | **HLS** | HLS | $0.61 | -40.9% | -82.9% | +7.0% | +15.0% | 4 | +1 | — | 3.3M | Unknown |
+| 8 | **GTK** | GTK | $4.05 | -50.8% | -68.9% | +1.2% | +17.0% | 5 | -1 | — | 438K | Unknown |
+| 9 | **CIA** | CIA | $1.97 | -70.1% | -75.3% | +13.5% | -15.8% | 3 | +3 | — | 3.4M | Unknown |
+| 10 | **PNR** | PNR | $3.43 | -41.8% | -52.0% | +4.3% | +7.5% | 6 | +3 | — | 3.6M | Unknown |
+| 11 | **OCL** | OCL | $6.75 | -60.7% | -69.4% | +11.6% | -7.6% | 3 | +2 | — | 78K | Unknown |
+| 12 | **OSL** | OSL | $0.58 | -62.1% | -97.4% | +17.0% | -27.0% | 2 | +2 | — | 354K | Unknown |
+| 13 | **VUL** | VUL | $1.18 | -76.0% | -90.3% | +23.7% | -14.8% | 2 | +2 | — | 6.2M | Unknown |
+| 14 | **IEL** | IEL | $2.55 | -57.7% | -92.1% | -7.6% | +25.5% | 2 | -2 | — | 2.4M | Unknown |
+| 15 | **KAO** | KAO | $0.80 | -70.2% | -70.2% | +8.1% | -4.5% | 2 | +2 | — | 264K | Unknown |
+| 16 | **CHN** | CHN | $1.06 | -59.7% | -89.0% | +6.5% | -6.1% | 2 | +3 | — | 1.8M | Unknown |
+| 17 | **BAP** | BAP | $0.89 | -61.1% | -86.9% | -8.2% | +13.5% | 3 | -2 | — | 3.5M | Unknown |
+| 18 | **NYR** | NYR | $0.53 | -62.0% | -62.0% | -6.2% | +13.1% | 4 | -1 | — | 148K | Unknown |
+| 19 | **ASB** | ASB | $4.61 | -47.4% | -47.4% | +1.1% | +8.1% | 6 | -1 | — | 1.3M | Unknown |
+| 20 | **MPW** | MPW | $1.35 | -56.5% | -72.2% | +22.2% | -19.9% | 3 | -1 | — | 111K | Unknown |
 
 **Sector breakdown:**
-- Unknown: 20 (BRE, CYL, OCC, PNR, HLS, GTK, MMI, CTD, MYG, ASL +10 more)
+- Unknown: 20 (CTD, BRE, MMI, CYL, SKS, RDY, HLS, GTK, CIA, PNR +10 more)
 
 ---
-> ⚠️ Coverage gaps: 0 tickers not downloaded, 0 batch(es) dropped, 708 info lookups failed.
+> ⚠️ Coverage gaps: 0 tickers not downloaded, 0 batch(es) dropped, 748 info lookups failed.
 
 *Filters: min price $0.50, min mcap $100M, min vol 50,000. General information only. Not personal financial advice.*
